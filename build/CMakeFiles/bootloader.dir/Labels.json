@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

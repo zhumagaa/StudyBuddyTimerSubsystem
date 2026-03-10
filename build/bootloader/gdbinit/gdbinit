@@ -1,0 +1,2 @@
+source /Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/bootloader/gdbinit/symbols
+source /Users/ayanat.zhu/esp/StudyBuddyTimerSubsystem/build/bootloader/gdbinit/connect
